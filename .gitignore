@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and compiled extensions
+build/
+dist/
+*.egg-info/
+*.so
+
+# Training and inference outputs
+/outputs/
+/logs/
+/pretrained/*.pth
+/pretrained/*.pt
+/pretrained/*.ckpt
+
+# Dataset downloads and generated artifacts
+/data/*/
+/datasets/*/data/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

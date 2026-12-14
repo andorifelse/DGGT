@@ -1,0 +1,14 @@
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+torchaudio==2.8.0+cu128
+numpy==1.26.4
+gsplat==1.5.3
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+transformers==4.53.3
+diffusers==0.34.0
+peft==0.16.0
+accelerate==1.9.0
+huggingface-hub<1.0
+sophuspy==1.2.0
+setuptools<80
