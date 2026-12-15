@@ -31,3 +31,4 @@ dist/
 .vscode/
 *.swp
 *.swo
+*.bak
